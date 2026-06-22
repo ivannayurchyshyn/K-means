@@ -1,1 +1,1 @@
-# K-means
+Marketing Strategy Optimization Model
